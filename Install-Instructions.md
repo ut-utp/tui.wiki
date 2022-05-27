@@ -1,5 +1,6 @@
 ### Windows
  - download `tui-windows.exe`
+ - TODO: eventually just, double click to open
  - open up a terminal
    + `cmd` works best on Windows at the moment
    + `PoweShell` works too but our default colour scheme doesn't play well with PowerShell's default blue background
@@ -17,6 +18,7 @@
 
 ### macOS
  - download `tui-macos`
+ - TODO: eventually just, double click to open
  - open up a terminal
    + the default `Terminal.app` works well
    + [`iTerm2`](https://iterm2.com/) works well too
@@ -24,6 +26,7 @@
    + (i.e. `cd ~/Downloads`)
  - set the permissions:
    + `chmod +x tui-macos`
+   + `xattr -dr com.apple.quarantine tui-macos`
  - run like this: `./tui-macos <path/to/program>`
    + where `<path/to/program>` if the file path to your assembly program (must end in `.asm`) or a memory dump (ends with `.mem`)
 
